@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kinabank</title>
+  <link rel="stylesheet" href="styleK.css">
+  <script src="./output.js" defer></script>
+</head>
+<body>
+  <div class="pb-[195px] wrapper">
+
+    <div class="flex justify-between items-center bg-[#981e32] px-[16px] w-[100%] header">
+      <div class="">
+        <img src="https://personal.kinabank.com.pg/drb/headerlogo.fa6685074509dfbe.svg" id="logo">
+      </div>
+      <div class="flex justify-center items-center bg-white p-[8px] rounded-[50%]">
+        <img src="./images/menu_24dp_2F2F2E_FILL0_wght400_GRAD0_opsz24.svg" class="w-[32px] h-[32px]">
+      </div>
+    </div>
+
+    <div class="px-[16px] pt-[113px] pb-[46px] text-white">
+      <p class="h-text">
+        Personal Online Banking
+      </p>
+    </div>
+
+    <form action="submit" id="kinaForm"
+      class="">
+      <div class="flex justify-center mb-[67px] hover:cursor-pointer" id="register">
+        <img src="./images/Background+Shadow.svg" class="w-[100%] h-[58px]">
+      </div>
+
+      <div class="font-[14px] text-[#2F2F2E] container">
+        <div class="username-wrapper">
+          <p class="mb-[5px]">Username</p>
+          <input type="text" class="k-username" required minlength="3" maxlength="20">
+        </div>
+
+
+          <div class="password-wrapper">
+            <p class="mb-[5px]">Password</p>
+            <input type="text" class="k-password" required minlength="3" maxlength="20">
+          </div>
+
+          <div class="flex justify-end mt-[9px] mb-[40px] font-[12px]">
+            <p>Forgot Password?</p>
+          </div>
+      </div>
+
+      <div class="flex justify-center">
+        <button type="submit"
+          class="bg-[#981E32]"
+        >
+          Submit
+        </button>
+      </div>
+
+
+    </form>
+
+
+
+  </div>
+
+  <div class="">
+    <img src="./images/Background.svg" class="w-[100%]">
+  </div>
+
+
+</body>
+</html>
